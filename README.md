@@ -92,7 +92,7 @@ L'objectif est d'offrir un fonctionnement complet, fiable et documenté selon un
    ```
 
 2. **Assembler et raccorder le matériel**
-   * Suivez le guide d'assemblage mécanique dans [`projet-original/documentations/fichier-montage.md`](projet-original/documentations/Electronics Guide.pdf) avec les pièces 3D de [`projet-original/stl-originaux/`](projet-original/stl-finaux/).
+   * Suivez le guide d'assemblage mécanique dans [`projet-original/documentations/fichier-montage.md`](projet-original/documentations/Electronics Guide.pdf) avec les pièces 3D de [`projet-original/stl-finaux/`](projet-original/stl-finaux/).
    * Référez-vous à [`projet-original/documentations/fichiers-electroniques.md`](projet-original/documentations/) pour câbler le `MFRC522` (`SPI`, `3,3 V`), le `MCP23017` (`I2C 0x20`), l'écran `LCD 20x4` (`I2C 0x28`) et les `3 DIP switchs`.
 
 3. **Téléverser le code**
