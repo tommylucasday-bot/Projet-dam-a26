@@ -96,7 +96,7 @@ L'objectif est d'offrir un fonctionnement complet, fiable et documenté selon un
    * Référez-vous à [`projet-original/documentations/fichiers-electroniques.md`](projet-original/documentations/) pour câbler le `MFRC522` (`SPI`, `3,3 V`), le `MCP23017` (`I2C 0x20`), l'écran `LCD 20x4` (`I2C 0x28`) et les `3 DIP switchs`.
 
 3. **Téléverser le code**
-   * Ouvrez le projet dans **Arduino IDE**, sélectionnez la carte **Arduino Nano Every** et le port série correspondant, puis cliquez sur **Téléverser**.
+   * Ouvrez le projet dans **Arduino IDE**, sélectionnez la carte **Arduino Nano Every** et le port série correspondant, C'est à vous de faire le code. .
    * Ouvrez le **Moniteur série** pour suivre la lecture du bloc `5`, l'état du solde et l'exécution des séquences `step8`.
 
 4. **Tester les scénarios d'utilisation**
