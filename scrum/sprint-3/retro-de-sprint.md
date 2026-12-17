@@ -15,6 +15,7 @@ Le **Sprint 3** conclut le cycle de réalisation du **mini-distributeur automati
 
 * **Assemblage et synchronisation des morceaux de code :** réunir toutes les briques logicielles développées séparément a représenté la difficulté principale du Sprint 3, en raison des interactions temporelles, des variables d'état et des accès aux bus de communication.
 * **Validation de la détection de stock :** le passage d'un capteur de distance vers une autre solution a exigé des essais complémentaires pour fiabiliser l'indication de présence ou d'absence de friandises.
+* Temps considérable dans le déploiement de l'impression 3D (plus de 70 h)
 
 ## Leçons apprises et préparation GitHub
 
