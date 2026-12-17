@@ -74,7 +74,7 @@
 | Evitez de traverser les perimetres                 | ☐ |    |
 | Lissage de la vitesse de la paroi z                 | ✅ |    |
 
-## Resistance
+## Resistance :
 ### Parois
 | Paramètre                         | Valeur  | Unité |
 |-----------------------------------|:-------:|:-----:|
@@ -123,7 +123,7 @@
 | Filament de remplissage solide              | `Defaut` |  |
 | Filament des parois              | `Defaut` |  |
 
-## Vitesse
+## Vitesse :
 ### Vitesse premiere couche
 | Paramètre                         | Valeur  | Unité |
 |-----------------------------------|:-------:|:-----:|
@@ -170,7 +170,7 @@
 | Surface superieure             |`2000`|  mm/s  |
 | Remplissage              |`100`|  %  |
 
-## Supports
+## Supports :
 ### Supports
 | Paramètre                         | Valeur  | Unité |
 |-----------------------------------|:-------:|:-----:|
@@ -222,7 +222,7 @@
 | Angle du diametre de la branche            |`5`| °   |
 | Diametre de la pointe             |`0,8`| mm   |
 
-## Autre
+## Autre :
 ### Adherence au lit
 | Paramètre                         | Valeur  | Unité |
 |-----------------------------------|:-------:|:-----:|
