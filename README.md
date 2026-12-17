@@ -15,7 +15,9 @@ L'objectif est d'offrir un fonctionnement complet, fiable et documenté selon un
 * **Motorisation (`MCP23017` à l'adresse `0x20`) :** commande de **4 moteurs pas à pas** en séquence demi-pas (`step8`), incluant l'arrêt simultané en sens contraires des **moteurs 3 et 4**.
 
 ### Visuel / Vidéo d'accroche
-> *Insérer ici votre photo ou vidéo/GIF de démonstration (`images/image-1.png`, etc.) montrant la sélection par DIP switchs, l'affichage du catalogue sur le LCD 20x4, le passage de la carte RFID à 5 000,00 $ puis à 0,00 $, et la distribution mécanique des produits.*
+
+
+
 
 ---
 
