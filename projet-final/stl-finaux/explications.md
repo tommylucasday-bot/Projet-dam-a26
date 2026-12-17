@@ -6,7 +6,7 @@
 |------------------------------|:-------:|:-----:|
 | Hauteur de couche            | `0,2`   | mm    |
 | Hauteur de première couche   | `0,2`   | mm    |
-| Sous-couche couleur mélangée | ☐ |       |
+| Sous-couche couleur mélangée | ☐      |       |
 
 ### Largeur d'extrusion
 
@@ -28,13 +28,13 @@
 |---------------------------------|:-------:|:-----:|
 | Position de la jointure         |`Alignee`|       |
 | Coutures eloignees              | ☐      |       |
-| Jointure en echarpe             | ✅     |     |
+| Jointure en echarpe             | ✅     |       |
 | Seuil de l'angle de l'echarpe   | `155`   | °    |
-| Echarpe sur tout le mur         | ☐      |     |
-| Pas d'echarpe                   | `10`    |     |
-| Joint en echarpe mur interieurs | ✅     |    |
-| Remplacer reglage jointure      | ☐      |    |
-| Vitesse d'essuyage automatique  | ✅     |    |
+| Echarpe sur tout le mur         | ☐      |       |
+| Pas d'echarpe                   | `10`    |       |
+| Joint en echarpe mur interieurs | ✅     |       |
+| Remplacer reglage jointure      | ☐      |       |
+| Vitesse d'essuyage automatique  | ✅     |       |
 
 ### Precision
 
@@ -62,17 +62,17 @@
 ### Avance
 | Paramètre                         | Valeur  | Unité |
 |-----------------------------------|:-------:|:-----:|
-| Ordre des murs                 |`int/ ext`|    |
-| Remplissage en premier                 | ☐ |    |
-| Debit des ponts                 |`1`|    |
-| Pont epais                 | ☐ |    |
-| Pont au dessus trous lames                 |`Aucun`|    |
-| Un seul mur surfaces supreieurs                 |`Surface Sup.`|    |
-| Une seule paroi sur la premiere couche                 | ☐ |    |
-| Zone de discontinuite de la vitesse                 | ✅ |    |
-| Coeffcient de lissage                 |`4`|    |
-| Evitez de traverser les perimetres                 | ☐ |    |
-| Lissage de la vitesse de la paroi z                 | ✅ |    |
+| Ordre des murs                         |`int/ ext`    |    |
+| Remplissage en premier                 | ☐           |    |
+| Debit des ponts                        |`1`           |    |
+| Pont epais                             | ☐           |    |
+| Pont au dessus trous lames             |`Aucun`       |    |
+| Un seul mur surfaces supreieurs        |`Surface Sup.`|    |
+| Une seule paroi sur la premiere couche | ☐            |    |
+| Zone de discontinuite de la vitesse    | ✅           |    |
+| Coeffcient de lissage                  |`4`           |    |
+| Evitez de traverser les perimetres     | ☐            |    |
+| Lissage de la vitesse de la paroi z    | ✅           |    |
 
 ## Resistance :
 ### Parois
