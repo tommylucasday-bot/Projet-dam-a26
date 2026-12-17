@@ -1,8 +1,11 @@
-# Carnet de sprint — Sprint 3
+# Carnet de Sprint 3 (Sprint Backlog) — Mini-Distributeur Automatique RFID
 
-## Objectif du sprint
-
-Reconstituer le prototype original fonctionnel de la machine distributrice et effectuer la démonstration complète du cycle d'achat.
+| ID Tâche | Élément lié | Description technique détaillée | Responsable | État |
+| :--- | :--- | :--- | :--- | :--- |
+| **S3-01** | `PB-03` / `PB-04` | Intégrer le lecteur RFID (`SPI`) et la gestion des cartes dans l'application du mini-distributeur. | Kylian Talom | `Terminé` |
+| **S3-02** | `PB-02` / `PB-08` | Remplacer l'approche par capteur de distance par une solution alternative fonctionnelle pour détecter l'absence de friandises. | Kylian Talom | `Terminé` |
+| **S3-03** | `PB-06` | Assembler les différents morceaux de code, synchroniser les états et faire fonctionner l'ensemble de la machinerie. | Kylian Talom | `Terminé` |
+| **S3-04** | `PB-07` | Structurer et déposer la documentation du projet et les artefacts Scrum sur **GitHub** (et plateformes associées). | Kylian Talom | `En cours` |
 
 ## Découpage des tâches et assignation
 
