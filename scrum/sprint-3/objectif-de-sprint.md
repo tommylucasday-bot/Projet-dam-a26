@@ -1,13 +1,14 @@
-# Objectif du Sprint 3
+# Objectif de Sprint 3 — Mini-Distributeur Automatique RFID
 
-## Vision globale
+## Objectif principal
 
-Reconstituer intégralement le prototype original de la machine distributrice fonctionnelle, valider l'interaction entre l'ensemble des sous-systèmes (mécanique, alimentation, moteurs et interface utilisateur) et réaliser la démonstration finale devant l'équipe enseignante.
+Intégrer le lecteur **RFID**, résoudre la détection d'absence de friandises (en passant du capteur de distance à une alternative fonctionnelle), assembler et synchroniser l'ensemble du code et finaliser la mise en ligne de la documentation sur **GitHub**.
 
-## Ce que nous voulons accomplir
+---
 
-* **Finalisation de l'assemblage mécanique :** S'assurer que l'ensemble des pièces imprimées en 3D (boîtier, porte vitrée, modules, spirales et supports moteurs) sont solidement fixées et alignées.
-* **Fiabilisation du câblage et de l'électronique :** Vérifier l'intégrité des connexions, l'isolation des fils et la stabilité de l'alimentation entre la logique de commande et les moteurs de distribution.
-* **Validation du cycle complet d'achat :** Tester de bout en bout le scénario utilisateur (affichage d'accueil, insertion de monnaie avec la carte, sélection du produit via les boutons, rotation de la spirale et récupération de l'article).
-* **Tests de robustesse et démonstration :** Corriger les derniers bogues logiciels ou mécaniques (blocage de spirale, rebonds de boutons, affichage des ruptures de stock) en vue de la démonstration officielle.
-* **Finaliser l'écran d'affichage des prix :** Faire en sorte que les prix affichés à l'écran puissent être modifiés et que la quantité en stock diminue selon le produit choisi.
+## Résultats attendus à l'issue du Sprint 3
+
+* **Paiement sans contact RFID opérationnel :** intégration du module RFID et validation de son interaction avec la logique de distribution.
+* **Détection fiable de l'absence de friandises :** remplacement de l'approche initiale par capteur de distance par une solution alternative éprouvée indiquant s'il reste des articles ou non.
+* **Intégration et synchronisation logicielles :** assemblage cohérent de l'ensemble des blocs de code (RFID, détection de stock, affichage et moteurs pas à pas) pour faire fonctionner la machinerie complète.
+* **Préparation du dépôt GitHub :** structuration et dépôt des documents techniques, schémas et carnets Scrum sur **GitHub** et les outils associés.
