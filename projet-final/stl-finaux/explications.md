@@ -1,6 +1,6 @@
 # Paramètres d'impression recommandés
 ## Qualité :
-### Hauteur de couche
+#### Hauteur de couche
 
 | Paramètre                    | Valeur  | Unité |
 |------------------------------|:-------:|:-----:|
@@ -8,7 +8,7 @@
 | Hauteur de première couche   | `0,2`   | mm    |
 | Sous-couche couleur mélangée | ☐      |       |
 
-### Largeur d'extrusion
+#### Largeur d'extrusion
 
 | Paramètre                    | Valeur  | Unité |
 |------------------------------|:-------:|:-----:|
@@ -22,7 +22,7 @@
 | Remplissage solide interne   | `0,42`  | mm    |
 | Supports                     | `0,42`  | mm    |
 
-### Jointure
+#### Jointure
 
 | Paramètre                       | Valeur  | Unité |
 |---------------------------------|:-------:|:-----:|
@@ -36,7 +36,7 @@
 | Remplacer reglage jointure      | ☐      |       |
 | Vitesse d'essuyage automatique  | ✅     |       |
 
-### Precision
+#### Precision
 
 | Paramètre                         | Valeur  | Unité |
 |-----------------------------------|:-------:|:-----:|
@@ -49,17 +49,17 @@
 | Compensation effet patte elephant |  `0,15` | mm    |
 | Hauteur Z precise                 |  ☐     |
 
-### Lissage
+#### Lissage
 | Paramètre                         | Valeur  | Unité |
 |-----------------------------------|:-------:|:-----:|
 | Type de lissage                   |`Pas de repassage`|    |
 
-### Generateur de mur
+#### Generateur de mur
 | Paramètre                         | Valeur  | Unité |
 |-----------------------------------|:-------:|:-----:|
 | Generateur de mur                 |`Classique`|    |
 
-### Avance
+#### Avance
 | Paramètre                         | Valeur  | Unité |
 |-----------------------------------|:-------:|:-----:|
 | Ordre des murs                         |`int/ ext`    |    |
@@ -75,7 +75,7 @@
 | Lissage de la vitesse de la paroi z    | ✅           |    |
 
 ## Resistance :
-### Parois
+#### Parois
 | Paramètre                         | Valeur  | Unité |
 |-----------------------------------|:-------:|:-----:|
 | Nombre de parois                 |`2`|    |
@@ -83,7 +83,7 @@
 | Incrustation de la paroi dans remplissage                 | ☐ |    |
 | Detecter les parois fines                 | ☐ |    |
 
-### Surfaces sup./inf.
+#### Surfaces sup./inf.
 | Paramètre                         | Valeur  | Unité |
 |-----------------------------------|:-------:|:-----:|
 | Motif couche superieure                 |`Ligne monotone`|    |
@@ -98,7 +98,7 @@
 | Couches Penetration peinture inferieure                |`7`|    |
 | Motif de remplissage solide               |`Rectiligne`|    |
 
-### Remplissage
+#### Remplissage
 | Paramètre                         | Valeur  | Unité |
 |-----------------------------------|:-------:|:-----:|
 | Densite de remplissage                 |`15`|  %  |
@@ -107,7 +107,7 @@
 | Longueur de l'ancre de remplissage                 |`400`|  %  |
 | Longueur maximale de l'ancre de remplissage                 |`20`|  mm  |
 
-### Avance
+#### Avance
 | Paramètre                         | Valeur  | Unité |
 |-----------------------------------|:-------:|:-----:|
 | Chevauchement de remplissage/mur                |`15`|  %  |
@@ -124,13 +124,13 @@
 | Filament des parois              | `Defaut` |  |
 
 ## Vitesse :
-### Vitesse premiere couche
+#### Vitesse premiere couche
 | Paramètre                         | Valeur  | Unité |
 |-----------------------------------|:-------:|:-----:|
 | 1iere couche                |`40`|  mm/s  |
 | Remplissage premiere couche                |`70`|  mm/s  |
 
-### Autres couches
+#### Autres couches
 | Paramètre                         | Valeur  | Unité | Seuil |
 |-----------------------------------|:-------:|:-----:|
 | Mur exterieur                |`60`|  mm/s  |
@@ -153,12 +153,12 @@
 | Support              |`150`|  mm/s  |
 | Interface de support              |`80`|  mm/s  |
 
-### Vitesse de deplacement
+#### Vitesse de deplacement
 | Paramètre                         | Valeur  | Unité |
 |-----------------------------------|:-------:|:-----:|
 | Deplacement               |`500`|  mm/s  |
 
-### Acceleration
+#### Acceleration
 | Paramètre                         | Valeur  | Unité |
 |-----------------------------------|:-------:|:-----:|
 | Impression normale              |`4000`|  mm/s  |
@@ -171,7 +171,7 @@
 | Remplissage              |`100`|  %  |
 
 ## Supports :
-### Supports
+#### Supports
 | Paramètre                         | Valeur  | Unité |
 |-----------------------------------|:-------:|:-----:|
 | Activer les supports             |✅|    |
@@ -182,18 +182,18 @@
 | Ne supporter que les regions critiques               | ☐ |  |
 | Eliminer les petits surplombs              | ✅ |  |
 
-### Radeau
+#### Radeau
 | Paramètre                         | Valeur  | Unité |
 |-----------------------------------|:-------:|:-----:|
 | Couches du radeau             |`0`| couches   |
 
-### Filament de support
+#### Filament de support
 | Paramètre                         | Valeur  | Unité |
 |-----------------------------------|:-------:|:-----:|
 | support/base du radeau             |`PETG`|    |
 | support/base d'interface            |`PLA`|    |
 
-### Avance
+#### Avance
 | Paramètre                         | Valeur  | Unité |
 |-----------------------------------|:-------:|:-----:|
 | Densite de premiere couche             |`90`| %   |
@@ -213,7 +213,7 @@
 | Longueur max des ponts           |`0`| mm   |
 | Hauteur de la couche de support independante             | ☐ |    |
 
-### Soutien aux arbres
+#### Soutien aux arbres
 | Paramètre                         | Valeur  | Unité |
 |-----------------------------------|:-------:|:-----:|
 | Distance entre les branches             |`5`| mm   |
@@ -223,7 +223,7 @@
 | Diametre de la pointe             |`0,8`| mm   |
 
 ## Autre :
-### Adherence au lit
+#### Adherence au lit
 | Paramètre                         | Valeur  | Unité |
 |-----------------------------------|:-------:|:-----:|
 | Boucle de jupe            |`2`|    |
@@ -232,7 +232,7 @@
 | Largeur de la bordure            |`5`| mm   |
 | Ecart bord-objet            |`0,1`| mm   |
 
-### Tour de Nettoyage
+#### Tour de Nettoyage
 | Paramètre                         | Valeur  | Unité |
 |-----------------------------------|:-------:|:-----:|
 | Activer           | ✅ |    |
@@ -251,13 +251,13 @@
 | Vitesse de repassage           |`10`|   |
 | Raclage lateral apres changement d'outil          | ☐ |   |
 
-### Options de purge
+#### Options de purge
 | Paramètre                         | Valeur  | Unité |
 |-----------------------------------|:-------:|:-----:|
 | Rincer dans le remplissage d'objet          | ☐ |    |
 | Rincer dans les supports de l'objet           | ✅ |    |
 
-### Mode special
+#### Mode special
 | Paramètre                         | Valeur  | Unité |
 |-----------------------------------|:-------:|:-----:|
 | Mode de tranchage          |`Standard` |    |
@@ -271,14 +271,14 @@
 | Epaisseur de la surface irreguliere          |`0,8`| mm   |
 | Appliquer surface irreguliere 1iere couche          | ☐ |    |
 
-### Avance
+#### Avance
 | Paramètre                         | Valeur  | Unité |
 |-----------------------------------|:-------:|:-----:|
 | Activer la detection d'encrassement         | ☐ |    |
 | Utiliser l'emboitement des poutres         | ☐ |    |
 | Profondeur d'emboitement region segmentee         |`0`| mm   |
 
-### Sortie G-code
+#### Sortie G-code
 | Paramètre                         | Valeur  | Unité |
 |-----------------------------------|:-------:|:-----:|
 | Reduire retraction remplissage        |`Auto`|    |
