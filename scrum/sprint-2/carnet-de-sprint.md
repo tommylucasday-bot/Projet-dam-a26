@@ -1,13 +1,8 @@
-# Objectif de Sprint 2 — Mini-Distributeur Automatique RFID
+# Carnet de Sprint 2 (Sprint Backlog) — Mini-Distributeur Automatique RFID
 
-## Objectif principal
-
-Résoudre l'alimentation permanente et l'échauffement des bobines des moteurs pas à pas, remplacer les expandeurs `PCF` par des expandeurs `MCP23017` plus performants en courant et fiabiliser le mécanisme de la porte du mini-distributeur automatique.
-
----
-
-## Résultats attendus à l'issue du Sprint 2
-
-* **Maîtrise thermique et énergétique des moteurs pas à pas :** élimination de l'état constamment excité des bobines au repos afin de réduire l'échauffement des enroulements.
-* **Migration matérielle vers le `MCP23017` (`I2C`) :** substitution des composants `PCF` par des expandeurs d'entrées/sorties `MCP23017` offrant une capacité en courant supérieure et une commande I2C fiable.
-* **Fiabilisation mécanique de la porte :** correction des jeux, frottements ou contraintes de la porte de la machine distributrice pour assurer une ouverture et une fermeture régulières.
+| ID Tâche | Élément lié | Description technique détaillée | Responsable | État |
+| :--- | :--- | :--- | :--- | :--- |
+| **S2-01** | `PB-05` | Corriger la commande des moteurs pas à pas afin qu'ils ne restent pas alimentés en continu et réduire l'échauffement des bobines. | Kylian Talom | `Terminé` |
+| **S2-02** | `PB-05` / `PB-06` | Remplacer les expandeurs `PCF` par des expandeurs `MCP23017` (`bus I2C`) offrant une capacité en courant supérieure pour le pilotage des moteurs. | Kylian Talom | `Terminé` |
+| **S2-03** | `PB-01` / `PB-05` | Corriger et ajuster la mécanique de la porte du mini-distributeur afin d'assurer un fonctionnement fluide sans blocage. | Kylian Talom | `Terminé` |
+| **S2-04** | `PB-05` | Vérifier la stabilité globale des quatre moteurs pas à pas (séquence de pas, couple et température des bobines) après intégration des `MCP23017`. | Kylian Talom | `Terminé` |
