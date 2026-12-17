@@ -14,11 +14,9 @@ L'objectif est d'offrir un fonctionnement complet, fiable et documenté selon un
 * **Deux profils de cartes :** une carte approvisionnée (`SOLDE_INITIAL_CARTE = 5000.0f`, soit `5 000,00 $`) qui se décrémente à chaque achat, et une carte de test à `0,00 $` (programmable via `programmerSoldeCarte(0.0f)`) qui affiche `SOLDE INSUFFISANT` sans actionner les moteurs.
 * **Motorisation (`MCP23017` à l'adresse `0x20`) :** commande de **4 moteurs pas à pas** en séquence demi-pas (`step8`), incluant l'arrêt simultané en sens contraires des **moteurs 3 et 4**.
 
-### Visuel / Vidéo d'accroche
+### Visuel / Vidéo 
 
-
-
-
+https://github.com/user-attachments/assets/b8c9cb4e-6edd-48b7-92c6-acf0098a7ee6
 ---
 
 ## 2. La structure générale du dépôt
