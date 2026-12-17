@@ -132,7 +132,7 @@
 
 #### Autres couches
 | Paramètre                         | Valeur  | Unité | Seuil |
-|-----------------------------------|:-------:|:-----:|
+|-----------------------------------|:-------:|:-----:|:-----:|
 | Mur exterieur                |`60`|  mm/s  |
 | Mur interieur                |`120`|  mm/s  |
 | Perimetres courts                |`50`|  %  |
